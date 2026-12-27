@@ -1,5 +1,6 @@
-## Hi there 👋
-
+<p align="center">
+  <img src="./banner.gif" alt="Neharika Padukone" width="100%" />
+</p>
 <!--
 **neharikapadukone/neharikapadukone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
